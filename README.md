@@ -1,0 +1,1 @@
+# kocdaniel.github.io
